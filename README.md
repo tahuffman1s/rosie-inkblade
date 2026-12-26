@@ -6,9 +6,9 @@ A 3D sword-fighting game for the reader's e-ink panel, **played with a pen**. Ap
 You are a knight of ink on islands of paper that float in the dark. There is no stick and no
 button to strike with: you draw what happens.
 
-![Title](../../docs/screenshots/inkblade-title.png)
-![A line being drawn](../../docs/screenshots/inkblade-play.png)
-![A piece cut out, and stains under the page](../../docs/screenshots/inkblade-cut.png)
+![Title](docs/screenshots/inkblade-title.png)
+![A line being drawn](docs/screenshots/inkblade-play.png)
+![A piece cut out, and stains under the page](docs/screenshots/inkblade-cut.png)
 
 ## Playing
 
@@ -110,3 +110,10 @@ changed; the new ones have been tried in the sim only, not on the panel.
 - **DOTS: BLUE.** Blue noise in the place of the ordered pattern: greys without the grid.
 - **STILL: CLEANED.** A picture that stands still is shown once more in greys, which takes
   the quick mode's shadows away.
+
+## Releases
+
+A push to `main` with a new version in `app.toml` (and the same in `Cargo.toml`) is tested, built and
+released here as `v<version>` by the workflow all of Rosie's apps share
+([rosie-apps](https://github.com/tahuffman1s/rosie-apps), `app.yml`). Rosie's store, whose signed
+index rosie-apps keeps, takes the latest release from here.
