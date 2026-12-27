@@ -648,6 +648,14 @@ To take a line back, end it below the picture.";
     fn flush(&mut self, g: &mut Game) {
         let now = self.now();
         let quick = self.quick();
+        // A top-up where the display has one now (eros's driver, with its `top_up`
+        // setting on): what stands is driven the rest of the way to black or white
+        // while the picture moves, with the display's own times.
+        let opts = g.show.options();
+        let top_up = tusche_rosie::top_up(&mut *self.cx);
+        if opts.top_up != top_up {
+            g.show.set_options(Options { top_up, ..opts });
+        }
         let dots = &self.r.dots;
         let mut panel = tusche_rosie::Display::new(&mut *self.cx, quick);
         let done = g.show.flush(

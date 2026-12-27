@@ -1,6 +1,6 @@
 [package]
 name = "rosie-inkblade"
-version = "0.1.8"
+version = "0.1.9"
 edition = "2021"
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/tahuffman1s/rosie-inkblade"
@@ -15,9 +15,9 @@ name = "inkblade"
 path = "src/main.rs"
 
 [dependencies]
-rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "2141b4f5381c" }
-tusche = { git = "https://github.com/tahuffman1s/tusche", rev = "217ca3f" }
-tusche-rosie = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "2141b4f5381c" }
+rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "c18d6b656720" }
+tusche = { git = "https://github.com/tahuffman1s/tusche", rev = "7ba0bb3" }
+tusche-rosie = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "c18d6b656720" }
 
 [dev-dependencies]
 tempfile = "3"
